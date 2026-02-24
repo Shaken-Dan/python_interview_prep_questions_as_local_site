@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="/static/style.css"/>
+    <style>{{ pygments_css | safe }}</style>
+</head>
+<body>
+
+<!-- Simple layout: left question list, right question + answer -->
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h1 class="sidebar-title">🐍 Python Interview</h1>
+        <p class="sidebar-subtitle">{{ total_questions }} вопросов · {{ total_topics }} тем</p>
+    </div>
+    <div class="question-list" id="question-list">
+        <!-- Filled by script.js -->
+    </div>
+</aside>
+
+<div class="divider" id="divider"></div>
+
+<main class="main" id="main">
+    <section class="question-screen" id="question-screen">
+        <div class="question-meta" id="question-meta"></div>
+        <article class="question-card" id="question-card">
+            <h2 class="question-title" id="question-title"></h2>
+            <div class="answer-body" id="answer-body"></div>
+        </article>
+    </section>
+</main>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
